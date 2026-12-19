@@ -15,7 +15,7 @@ Why do tokens drop out?
 Are installations delivered early, on time or late against the promised date?
 Can each city's stock and installer teams clear the awaiting-installation backlog?
 Dashboard preview
-<!-- dashboard.png -->
+!(dashboard.png)
 
 Dashboard
 
